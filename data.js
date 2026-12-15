@@ -7,7 +7,7 @@ window.SITE_CONFIG = {
   "email": "sberatcakir@gmail.com",
   "bookingUrl": "mailto:sberatcakir@gmail.com?subject=Two%20biggest%20leaks",
   "xHandle": "@yourhandle",
-  "photoSrc": null,
+  "photoSrc": "assets/berat-photo.jpg",
   "availability": "Taking 2 new DTC retainers or agency partnerships"
 };
 

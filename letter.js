@@ -101,10 +101,15 @@
       $("#letter-author").textContent = CFG.name;
     }
     if (CFG.photoSrc) {
-      const img = $("#portrait-img");
+      const avatar = $(".portrait-initials");
+      const img = document.createElement("img");
       img.src = CFG.photoSrc;
-      img.hidden = false;
-      $("#portrait-placeholder").hidden = true;
+      img.alt = CFG.name || "Berat Çakır";
+      avatar.textContent = "";
+      avatar.appendChild(img);
+      avatar.classList.add("has-photo");
+      const note = $(".portrait-meta small");
+      if (note) note.hidden = true;
     }
     $("#contact-email-display").textContent = CFG.email || "berat@yourdomain.com";
     const bookLink = $("#contact-book-link");
