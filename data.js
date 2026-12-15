@@ -4,8 +4,8 @@ window.SITE_CONFIG = {
   "name": "Berat \u00c7ak\u0131r",
   "role": "Direct Response Email Copywriter & Strategist",
   "tagline": "Email copy, offer strategy & lifecycle retention for DTC brands \u2014 built in niches where paid ads are banned.",
-  "email": "berat@yourdomain.com",
-  "bookingUrl": "#book-call",
+  "email": "sberatcakir@gmail.com",
+  "bookingUrl": "mailto:sberatcakir@gmail.com?subject=Two%20biggest%20leaks",
   "xHandle": "@yourhandle",
   "photoSrc": null,
   "availability": "Taking 2 new DTC retainers or agency partnerships"
