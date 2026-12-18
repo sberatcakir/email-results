@@ -97,7 +97,7 @@
   /* 1. Config & Optional Portrait */
   function initConfig() {
     if (CFG.name) {
-      $("#letter-header-name").textContent = CFG.name;
+      if ($("#letter-header-name")) $("#letter-header-name").textContent = CFG.name;
       $("#letter-author").textContent = CFG.name;
     }
     if (CFG.photoSrc) {
@@ -191,7 +191,7 @@
     const biggest = BIGGEST_IDS.map((id) => emailById[id]).filter(Boolean);
     const favs = FAVORITE_IDS.map((id) => emailById[id]).filter(Boolean);
     $("#shelf-biggest").innerHTML = biggest.map((em) => emailCardHtml(em, "biggest")).join("");
-    $("#shelf-favorites").innerHTML = favs.map((em) => emailCardHtml(em, "favorites")).join("");
+    if ($("#shelf-favorites")) $("#shelf-favorites").innerHTML = favs.map((em) => emailCardHtml(em, "favorites")).join("");
   }
 
   /* 4. Deep-Dive Vault + 12-Brand Explorer */
