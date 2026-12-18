@@ -1744,3 +1744,12 @@ a {
     padding: 12px;
   }
 }
+
+/* Final CTA at the very bottom */
+.final-cta {
+  padding-top: 56px;
+  padding-bottom: 24px;
+}
+.final-cta .offer-box {
+  margin-bottom: 0;
+}

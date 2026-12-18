@@ -580,7 +580,7 @@
     });
 
     $("#contact-copy-btn").addEventListener("click", copyEmail);
-    $("#letter-copy-email").addEventListener("click", copyEmail);
+    document.querySelectorAll("#letter-copy-email, [data-copy-email]").forEach((b) => b.addEventListener("click", copyEmail));
 
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") {
